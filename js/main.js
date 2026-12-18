@@ -187,10 +187,9 @@
   var typedEl = document.getElementById('typedText');
   var typedPrefix = document.querySelector('.hero__typed-prefix');
   var roles = [
-    'grad student',
+    'Ph.D. student',
     'sessional instructor',
     'researcher at MAMBA Lab',
-    'future Ph.D. student',
     'former lecturer at BRAC University',
     'former software engineer'
   ];
