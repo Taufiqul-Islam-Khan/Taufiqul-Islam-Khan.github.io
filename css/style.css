@@ -2356,6 +2356,11 @@ p, li, .hero__title-fade { -webkit-hyphens: auto; hyphens: auto; }
   .header__links { background: none; border: none; padding: 0; }
 }
 
+/* the full menu needs this room; the same links are in the footer */
+@media (max-width: 760px) {
+  .header__actions { display: none; }
+}
+
 @media (max-width: 640px) {
   :root { --header-h: 64px; }
 
