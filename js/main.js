@@ -317,7 +317,7 @@
 
   // ========== STAGGERED REVEAL ==========
   var gridContainers = document.querySelectorAll(
-    '.projects__grid, .research__grid, .skills__rows, .impact__grid, .achievements__list, .talks__grid, .beyond__grid'
+    '.projects__grid, .research__grid, .skills__grid, .impact__grid, .achievements__list, .talks__grid, .beyond__grid'
   );
 
   gridContainers.forEach(function (grid) {
