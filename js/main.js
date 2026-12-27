@@ -152,9 +152,31 @@
   burger.addEventListener('click', toggleMenu);
   overlay.addEventListener('click', closeMenu);
 
-  nav.querySelectorAll('.nav-link').forEach(function (link) {
+  nav.querySelectorAll('a.nav-link').forEach(function (link) {
     link.addEventListener('click', closeMenu);
   });
+
+  // ========== "MORE" MENU ==========
+  var more = document.getElementById('more');
+  if (more) {
+    var moreBtn = more.querySelector('.more__btn');
+    var setMore = function (open) {
+      more.classList.toggle('open', open);
+      moreBtn.setAttribute('aria-expanded', String(open));
+    };
+    moreBtn.addEventListener('click', function () {
+      setMore(!more.classList.contains('open'));
+    });
+    document.addEventListener('click', function (e) {
+      if (!more.contains(e.target)) setMore(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && more.classList.contains('open')) {
+        setMore(false);
+        moreBtn.focus();
+      }
+    });
+  }
 
   // ========== ACTIVE NAV LINK ON SCROLL ==========
   var sections = document.querySelectorAll('section[id]');
