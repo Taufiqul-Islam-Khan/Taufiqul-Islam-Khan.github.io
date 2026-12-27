@@ -38,7 +38,7 @@ A multi-page portfolio built with vanilla HTML, CSS, and JavaScript — no frame
 │   └── style.css           # All styles, themes, and responsive rules
 ├── js/
 │   └── main.js             # Animations, interactions, and UI logic
-├── potrait of me.jpg        # Profile photo
+├── assets/                 # Portrait photos (home banner and About)
 └── *.pdf                   # Resume (not tracked in version control)
 ```
 
