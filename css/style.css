@@ -2319,17 +2319,17 @@ button { font-family: inherit; }
 .news__list { list-style: none; }
 .news__item {
   display: grid;
-  grid-template-columns: 130px minmax(0, 1fr);
-  gap: 24px;
-  padding: 20px 0;
+  grid-template-columns: 110px minmax(0, 1fr);
+  gap: 16px;
+  padding: 11px 0;
   border-top: 1px solid var(--color-border);
 }
-.news__date { color: var(--color-text-secondary); font-size: .95rem; line-height: 1.6; }
-.news__title { font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; line-height: 1.4; margin-bottom: 4px; }
-.news__item p { color: var(--color-text-secondary); line-height: 1.7; text-align: justify; }
+.news__date { color: var(--color-text-secondary); font-size: .95rem; line-height: 1.7; }
+.news__title { color: var(--color-text); font-weight: 600; }
+.news__item p { color: var(--color-text-secondary); line-height: 1.6; }
 .news a { color: var(--color-accent); }
 .news a:hover { text-decoration: underline; }
-.news__more { display: flex; gap: 24px; padding-top: 20px; border-top: 1px solid var(--color-border); }
+.news__more { display: flex; gap: 24px; padding-top: 14px; border-top: 1px solid var(--color-border); }
 
 /* Hyphens keep the gaps small in justified text */
 p, li, .hero__title-fade { -webkit-hyphens: auto; hyphens: auto; }
