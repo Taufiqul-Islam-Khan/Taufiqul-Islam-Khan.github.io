@@ -1601,31 +1601,24 @@ button { font-family: inherit; }
 }
 
 /* ---------- SKILLS ---------- */
-.skills__grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 32px;
-}
-
-.skill-group__title {
-  font-size: .88rem;
-  font-weight: 700;
-  margin-bottom: 16px;
-  color: var(--color-text);
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.skill-group__title svg {
-  color: var(--color-accent);
-  flex-shrink: 0;
-}
-
-.skill-group__items {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+.skills__intro { max-width: 720px; margin: -28px 0 36px; color: var(--color-text-secondary); line-height: 1.7; text-align: justify; hyphens: auto; }
+.skills__intro a, .skill-row__text a { color: var(--color-accent); text-decoration: underline; text-underline-offset: 3px; }
+.skills__rows { list-style: none; border-bottom: 1px solid var(--color-border); }
+.skill-row { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; padding: 28px 0; border-top: 1px solid var(--color-border); }
+.skill-row__name { font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; line-height: 1.4; }
+.skill-row__text { color: var(--color-text-secondary); line-height: 1.7; text-align: justify; hyphens: auto; margin-bottom: 16px; }
+.skill-row__tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.skill-row__tags .skill-chip { padding: 5px 13px; }
+.skills__subtitle { font-family: var(--font-display); font-size: 1.4rem; margin: 56px 0 20px; }
+.skills__soft { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 48px; margin: 0; }
+.skills__soft > div { border-top: 1px solid var(--color-border); padding-top: 18px; }
+.skills__soft dt { font-weight: 700; color: var(--color-text); margin-bottom: 6px; }
+.skills__soft dd { margin: 0; font-size: .92rem; line-height: 1.65; color: var(--color-text-secondary); text-align: justify; hyphens: auto; }
+.skills__updated { margin-top: 40px; font-size: .82rem; color: var(--color-text-secondary); }
+@media (max-width: 640px) {
+  .skills__intro { margin-top: 0; }
+  .skill-row { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 24px 0; }
+  .skills__soft { grid-template-columns: minmax(0, 1fr); }
 }
 
 .skill-chip {

@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261228d">
+  <link rel="stylesheet" href="css/style.css?v=20261228f">
   <script>try{if(sessionStorage.getItem('portfolio-loaded'))document.documentElement.classList.add('preloaded')}catch(e){}</script>
 </head>
 <body>
@@ -85,85 +85,90 @@
   <!-- ========== SKILLS SECTION ========== -->
   <section class="section section--alt skills" id="skills">
     <div class="container">
-      <span class="section__label reveal-slide">Skills & Tools</span>
-      <h2 class="section__title split-text">Technical Proficiencies</h2>
-      <div class="skills__grid">
-        <div class="skill-group reveal-slide">
-          <h3 class="skill-group__title">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            Programming Languages
-          </h3>
-          <div class="skill-group__items">
-            <span class="skill-chip" data-level="95">Python</span>
-            <span class="skill-chip" data-level="90">Java</span>
-            <span class="skill-chip" data-level="80">JavaScript</span>
-            <span class="skill-chip" data-level="85">SQL</span>
-            <span class="skill-chip" data-level="80">HTML</span>
-            <span class="skill-chip" data-level="75">CSS</span>
-            <span class="skill-chip" data-level="70">Groovy</span>
+      <span class="section__label reveal-slide">Skills</span>
+      <h2 class="section__title split-text">What I Do Well</h2>
+      <p class="skills__intro reveal-slide">I would rather show my skills through my work than give a long list of tools. Each one below links to something I have built, written or taught.</p>
+      <ul class="skills__rows">
+        <li class="skill-row reveal-slide">
+          <h3 class="skill-row__name">Research</h3>
+          <div>
+            <p class="skill-row__text">I design benchmarks that show how well AI tools work on real software projects. I built <a href="https://doi.org/10.48550/arXiv.2612.01019" target="_blank" rel="noopener">FineCR</a>, a benchmark of 500 hand-checked code review comments. I also studied earlier work in the field for <a href="https://doi.org/10.48550/arXiv.2602.13377" target="_blank" rel="noopener">a survey</a> accepted in Empirical Software Engineering.</p>
+            <ul class="skill-row__tags" aria-label="Research skills">
+              <li class="skill-chip">Benchmark design</li>
+              <li class="skill-chip">LLM evaluation</li>
+              <li class="skill-chip">Literature review</li>
+            </ul>
           </div>
-        </div>
-        <div class="skill-group reveal-slide">
-          <h3 class="skill-group__title">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-            Frameworks & Libraries
-          </h3>
-          <div class="skill-group__items">
-            <span class="skill-chip" data-level="90">Spring Boot</span>
-            <span class="skill-chip" data-level="80">React</span>
-            <span class="skill-chip" data-level="75">Flask</span>
-            <span class="skill-chip" data-level="80">Node.js</span>
-            <span class="skill-chip" data-level="75">Express</span>
-            <span class="skill-chip" data-level="85">TensorFlow</span>
-            <span class="skill-chip" data-level="80">Selenium</span>
+        </li>
+        <li class="skill-row reveal-slide">
+          <h3 class="skill-row__name">Writing</h3>
+          <div>
+            <p class="skill-row__text">Writing is one of my strengths. I have co-authored <a href="research.html">four research publications</a>. As an instructor, I also write exams, assignments and feedback that students can follow.</p>
+            <ul class="skill-row__tags" aria-label="Writing skills">
+              <li class="skill-chip">Research papers</li>
+              <li class="skill-chip">Documentation</li>
+              <li class="skill-chip">LaTeX</li>
+            </ul>
           </div>
-        </div>
-        <div class="skill-group reveal-slide">
-          <h3 class="skill-group__title">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
-            AI / ML / Research
-          </h3>
-          <div class="skill-group__items">
-            <span class="skill-chip" data-level="90">Machine Learning</span>
-            <span class="skill-chip" data-level="88">NLP / LLM</span>
-            <span class="skill-chip" data-level="85">Data Science</span>
-            <span class="skill-chip" data-level="92">SE Research</span>
-            <span class="skill-chip" data-level="85">Benchmark Design</span>
+        </li>
+        <li class="skill-row reveal-slide">
+          <h3 class="skill-row__name">Teaching and mentoring</h3>
+          <div>
+            <p class="skill-row__text">I have <a href="experience.html">taught university courses</a> in Canada and Bangladesh and coordinated two of them. I guide students through theses and team projects and I enjoy <a href="talks.html">speaking to students</a> outside class.</p>
+            <ul class="skill-row__tags" aria-label="Teaching and mentoring skills">
+              <li class="skill-chip">Course planning</li>
+              <li class="skill-chip">Mentoring</li>
+              <li class="skill-chip">Public speaking</li>
+            </ul>
           </div>
-        </div>
-        <div class="skill-group reveal-slide">
-          <h3 class="skill-group__title">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
-            Databases & Cloud
-          </h3>
-          <div class="skill-group__items">
-            <span class="skill-chip" data-level="80">MongoDB</span>
-            <span class="skill-chip" data-level="85">SQL Databases</span>
-            <span class="skill-chip" data-level="75">AWS</span>
-            <span class="skill-chip" data-level="70">3dSpace</span>
+        </li>
+        <li class="skill-row reveal-slide">
+          <h3 class="skill-row__name">Software engineering</h3>
+          <div>
+            <p class="skill-row__text">At BJIT Group I built <a href="projects.html">backend services</a> for a Japanese client in an agile team, with unit tests and regular refactoring. I now teach the same practices. Java and Python are my main languages.</p>
+            <ul class="skill-row__tags" aria-label="Software engineering skills">
+              <li class="skill-chip">Java</li>
+              <li class="skill-chip">Python</li>
+              <li class="skill-chip">Spring Boot</li>
+              <li class="skill-chip">SQL</li>
+              <li class="skill-chip">Git</li>
+            </ul>
           </div>
-        </div>
-        <div class="skill-group reveal-slide">
-          <h3 class="skill-group__title">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
-            Tools & Platforms
-          </h3>
-          <div class="skill-group__items">
-            <span class="skill-chip" data-level="90">Git</span>
-            <span class="skill-chip" data-level="85">GitHub</span>
-            <span class="skill-chip" data-level="80">GitLab</span>
-            <span class="skill-chip" data-level="80">Bitbucket</span>
-            <span class="skill-chip" data-level="85">Jira</span>
-            <span class="skill-chip" data-level="80">Docker</span>
-            <span class="skill-chip" data-level="90">Linux</span>
-            <span class="skill-chip" data-level="85">Bash</span>
-            <span class="skill-chip" data-level="88">LaTeX</span>
-            <span class="skill-chip" data-level="85">Overleaf</span>
-            <span class="skill-chip" data-level="75">Postman</span>
-            <span class="skill-chip" data-level="80">VS Code</span>
+        </li>
+        <li class="skill-row reveal-slide">
+          <h3 class="skill-row__name">AI and data</h3>
+          <div>
+            <p class="skill-row__text">I work with large language models in my research. At ServiceEngine I trained a <a href="projects.html">license plate detection model</a> and built data pipelines, some of which ran every day.</p>
+            <ul class="skill-row__tags" aria-label="AI and data skills">
+              <li class="skill-chip">LLMs</li>
+              <li class="skill-chip">TensorFlow</li>
+              <li class="skill-chip">Data pipelines</li>
+              <li class="skill-chip">AWS</li>
+            </ul>
           </div>
+        </li>
+      </ul>
+
+      <h3 class="skills__subtitle reveal-slide">How I work</h3>
+      <dl class="skills__soft">
+        <div class="reveal-slide">
+          <dt>Taking initiative</dt>
+          <dd>When something is missing, I try to build it. I made a small search tool for my own research and ran a workshop to help new students finish their first project.</dd>
         </div>
-      </div>
+        <div class="reveal-slide">
+          <dt>Teamwork</dt>
+          <dd>I have worked in an agile software team, written papers with co-authors and planned shared courses with other instructors.</dd>
+        </div>
+        <div class="reveal-slide">
+          <dt>Clear communication</dt>
+          <dd>I explain technical ideas to different people, from school students to researchers at a conference poster session.</dd>
+        </div>
+        <div class="reveal-slide">
+          <dt>Time management</dt>
+          <dd>I taught two courses in 2026 while doing my own research and finishing my M.Sc. thesis.</dd>
+        </div>
+      </dl>
+      <p class="skills__updated">Last updated December 2026</p>
     </div>
   </section>
   </main>
@@ -211,6 +216,6 @@
     </button>
   </div>
 
-  <script src="js/main.js?v=20261228"></script>
+  <script src="js/main.js?v=20261228b"></script>
 </body>
 </html>
